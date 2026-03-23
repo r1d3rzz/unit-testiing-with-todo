@@ -38,8 +38,9 @@ const TodoSection = () => {
             placeholder="e.g. hello world"
             onChange={inputChangeHandler}
             value={value}
+            data-testid="input"
           />
-          <button type="submit" className="border px-2">
+          <button data-testid="submitBtn" type="submit" className="border px-2">
             Submit
           </button>
         </form>
@@ -47,6 +48,7 @@ const TodoSection = () => {
 
       <div className="mb-3 flex gap-2">
         <select
+          data-testid="filter"
           className="border p-2"
           onChange={(e) => setFilter(e.target.value as any)}
         >
@@ -56,6 +58,7 @@ const TodoSection = () => {
         </select>
 
         <input
+          data-testid="search"
           type="text"
           className="border p-2 w-full"
           placeholder="search todo"
